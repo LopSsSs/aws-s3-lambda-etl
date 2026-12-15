@@ -1,0 +1,9 @@
+date,category,amount
+2026-12-01,jardineria,120.50
+2026-12-02,piscinas,85.00
+2026-12-03,jardineria,60.00
+2026-12-04,,40.00
+2026-12-05,riego,no-es-numero
+2026-12-06,piscinas,115.25
+2026-12-07,riego,42.75
+2026-12-08,jardineria,
