@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/img/banner.svg" alt="AWS — S3 + Lambda + CloudWatch" width="100%"></p>
+
+<p align="center"><img alt="AWS" src="https://img.shields.io/badge/AWS-S3%20%2B%20Lambda-ff9900?logo=amazonaws&logoColor=white?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776ab?logo=python&logoColor=white?style=flat-square"> <img alt="SAM" src="https://img.shields.io/badge/SAM-infraestructura-232f3e?style=flat-square"> <img alt="Tests" src="https://img.shields.io/badge/tests-3%2F3-2ea44f?style=flat-square"></p>
+
 # Demo AWS — S3 + Lambda + CloudWatch
 
 Mini-proyecto para demostrar, con código real, el flujo AWS más pedido en
